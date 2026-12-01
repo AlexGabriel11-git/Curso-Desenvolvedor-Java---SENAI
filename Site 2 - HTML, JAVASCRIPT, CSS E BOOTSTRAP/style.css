@@ -1,0 +1,619 @@
+img {
+    width: 500px;
+}
+
+body {
+    background: radial-gradient(circle, #24113d, #0b0912, #07060b);
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cabecalho h1 {
+    color: white;
+    font-family: Rajdhani, sans-serif;
+    font-size: 50px;
+}
+
+.cabecalho img {
+    width: 85px;
+    height: auto;
+    padding: 10px 18px;
+}
+
+.cabecalho h1 span {
+    color: #FFD21C;
+    font-family: Rajdhani, sans-serif;
+    font-size: 50px;
+}
+
+nav {
+    display: flex;
+    gap: 70px;
+    margin-left: 100px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Rajdhani, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #B44CFF;
+    text-shadow: 0 0 10px #B44CFF;
+    transform: translateY(-5px);
+}
+
+.destaque h2 span {
+    color: #FFD21C;
+    font-size: 50px;
+}
+
+.destaque h2 {
+    color: white;
+    text-align: center;
+    font-family: Rajdhani, sans-serif;
+    font-size: 39px;
+    margin-bottom: 50px;
+}
+
+.icone-menu {
+    display: inline-flex;
+    align-items: center;
+    color: #b56aff;
+    margin-right: 5px;
+    transition: 0.3s;
+}
+
+.icone-menu svg {
+    width: 18px;
+    height: 18px;
+    stroke-width: 2;
+}
+
+nav a:hover .icone-menu {
+    color: #ffd700;
+    filter: drop-shadow(0 0 6px #b56aff);
+}
+
+.produtos {
+    text-align: center;
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: column;
+}
+
+.produtos h2 {
+    color: #ffffff;
+    font-size: 28px;
+    font-family: Rajdhani, sans-serif;
+}
+
+.produto-card {
+background-color: #1b1028;
+border: 1px solid #8a2be2;
+border-radius: 12px;
+padding: 20px;
+width: 100%;
+text-align: center;
+color: white;
+box-shadow: 0 0 12px #8a2be2;
+transition: 0.3s;
+display: flex;
+flex-direction: column;
+align-items: center;
+min-height: 600px;
+}
+
+.produto-card img {
+    width: 100%;
+    height: 355px;
+    object-fit: contain;
+}
+
+.produto-card:hover {
+    box-shadow: 0 0 22px #B44CFF;
+    transform: translateY(-5px);
+}
+
+.produto-card h3 {
+    color: #FFD21C;
+    font-family: Rajdhani, sans-serif;
+    font-size: 26px;
+    letter-spacing: 2px;
+    min-height: 62px;
+}
+
+.produto-card .preco {
+    color: #FFD21C;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.produto-card button {
+    background-color: #8a2be2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 25px;
+    transition: 0.3s;
+    cursor: pointer;
+    margin-top: auto;
+}
+
+.produto-card button:hover {
+    background-color: #B44CFF;
+    box-shadow: 0 0 12px #B44CFF;
+}
+
+.produto-card p {
+    font-family: Rajdhani, sans-serif;
+    font-size: 18px;
+    
+}
+
+.lista-produtos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;    
+}
+
+.destaque p {
+    color: white;
+
+}
+
+.ofertas {
+    padding: 40px 20px;
+}
+
+.ofertas h2 {
+    color: #FFD21C;
+    font-family: Rajdhani, sans-serif;
+    font-size: 32px;
+    text-align: center;
+    text-shadow: 0 0 10px #8a2be2;
+
+}
+
+.banner-oferta {
+    background-color: #1b1028;
+    border-radius: 15px;
+    padding: 35px;
+    width: 80%;
+    margin: 0 auto;
+    border: 1px solid #8a2be2;
+    box-shadow: 0 0 12px #8a2be2;
+}
+
+.banner-oferta h3 {
+    color: #FFD21C;
+    font-family: Rajdhani, sans-serif;
+    font-size: 30px;
+    text-align: center;
+}
+
+.banner-oferta p {
+    color: #ffffff;
+    font-family: Rajdhani, sans-serif;
+    font-size: 18px;
+    text-align: center;
+    
+}
+
+.banner-oferta button {
+    background-color: #8a2be2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 30px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;      
+}
+
+.banner-oferta button:hover {
+    background-color: #B44CFF;
+    box-shadow: 0 0 12px #B44CFF;
+    transition: 0.3s;
+}
+
+
+
+.categorias {
+    margin-top: 50px;
+    padding: 30px;
+}
+
+.categorias h2 {
+    color: #ffd700;
+    text-align: center;
+    font-family: Rajdhani, sans-serif;
+    font-size: 50px;
+}
+
+.lista-categorias {
+    display: flex;
+    gap: 20px;
+}
+
+.categoria-card {
+    width: 25%;
+    height: 200px;
+    background-color: #1a1a1a;
+    border: 2px solid #8a2be2;
+    cursor: pointer;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;      
+}
+
+.categoria-card:hover {
+    box-shadow: 0 0 22px #B44CFF;
+    transition: 0.3s;
+    transform: translateY(-5px);
+}
+
+.categoria-card h3{
+    color: #ffd700;
+    font-family: Rajdhani, sans-serif;
+    font-size: 35px;
+}
+
+.categoria-card:nth-child(1) {
+    background-image: url(categoria-action-figure.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.categoria-card:nth-child(2) {
+    background-image: url(categoria-iluminacao.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.categoria-card:nth-child(3) {
+    background-image: url(categoria-decoracao2.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.categoria-card:nth-child(4) {
+    background-image: url(categoria-acessorios.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+}
+
+@media (max-width: 900px) {
+    .lista-produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .produto-card {
+        min-height: 560px;
+    }
+}
+
+@media (max-width: 600px) {
+    .lista-produtos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .produto-card {
+        width: 100%;
+        min-height: 560px;
+    }
+}
+
+.oculto {
+    display: none;
+}
+
+/* AJUSTES DO CABEÇALHO PARA TABLETS */
+@media (max-width: 900px) {
+    .cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        margin-left: 0;
+        gap: 25px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/* AJUSTES DO CABEÇALHO PARA CELULARES */
+@media (max-width: 600px) {
+    .cabecalho {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .cabecalho h1,
+    .cabecalho h1 span {
+        font-size: 35px;
+    }
+
+    .cabecalho img {
+        width: 70px;
+    }
+
+    nav {
+        margin-left: 0;
+        gap: 12px;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 900px) {
+    .lista-categorias {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categoria-card {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .categorias {
+        padding: 15px;
+    }
+
+    .categorias h2 {
+        font-size: 35px;
+    }
+
+    .lista-categorias {
+        grid-template-columns: 1fr;
+    }
+
+    .categoria-card {
+        height: 170px;
+    }
+
+    .categoria-card h3 {
+        font-size: 27px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .ofertas {
+        padding: 25px 15px;
+    }
+
+    .ofertas h2 {
+        font-size: 27px;
+    }
+
+    .banner-oferta {
+        width: 100%;
+        padding: 25px 15px;
+    }
+
+    .banner-oferta h3 {
+        font-size: 23px;
+    }
+
+    .banner-oferta p {
+        font-size: 16px;
+    }
+
+    .banner-oferta button {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+
+/* TELA DE PAGAMENTO */
+
+.pagina-pagamento {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.pagina-pagamento h2 {
+    color: white;
+    font-family: Rajdhani, sans-serif;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pagina-pagamento h2 span {
+    color: #FFD21C;
+}
+
+.conteudo-pagamento {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.resumo-compra,
+.dados-comprador,
+.formas-pagamento,
+.finalizar-pedido {
+    background-color: #1b1028;
+    border: 1px solid #8a2be2;
+    border-radius: 12px;
+    padding: 25px;
+    color: white;
+    box-shadow: 0 0 12px #8a2be2;
+}
+
+.resumo-compra,
+.finalizar-pedido {
+    grid-column: 1 / -1;
+}
+
+.pagina-pagamento h3 {
+    color: #FFD21C;
+    font-family: Rajdhani, sans-serif;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.produto-escolhido {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.produto-escolhido img {
+    width: 130px;
+    height: 130px;
+    object-fit: contain;
+}
+
+.produto-escolhido h4 {
+    font-family: Rajdhani, sans-serif;
+    font-size: 23px;
+}
+
+.produto-escolhido .preco {
+    color: #FFD21C;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.dados-comprador label {
+    display: block;
+    margin: 12px 0 5px;
+    font-family: Rajdhani, sans-serif;
+}
+
+.dados-comprador input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #8a2be2;
+    border-radius: 7px;
+    background-color: #0b0912;
+    color: white;
+    font-size: 16px;
+}
+
+.formas-pagamento label {
+    display: block;
+    margin: 15px 0;
+    font-family: Rajdhani, sans-serif;
+    font-size: 18px;
+}
+
+.formas-pagamento input {
+    accent-color: #8a2be2;
+    margin-right: 8px;
+}
+
+.finalizar-pedido {
+    text-align: center;
+}
+
+.finalizar-pedido #total-compra {
+    color: #FFD21C;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.finalizar-pedido button {
+    display: block;
+    margin: 20px auto;
+    padding: 13px 30px;
+    background-color: #8a2be2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.finalizar-pedido button:hover {
+    background-color: #B44CFF;
+    box-shadow: 0 0 12px #B44CFF;
+}
+
+.finalizar-pedido a {
+    color: #FFD21C;
+    text-decoration: none;
+    font-family: Rajdhani, sans-serif;
+}
+
+
+
+/* RESPONSIVIDADE DO PAGAMENTO */
+
+@media (max-width: 600px) {
+
+    .pagina-pagamento {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    .pagina-pagamento h2 {
+        font-size: 30px;
+    }
+
+    .conteudo-pagamento {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .resumo-compra,
+    .finalizar-pedido {
+        grid-column: auto;
+    }
+
+    .produto-escolhido {
+        gap: 12px;
+    }
+
+    .produto-escolhido img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .pagina-pagamento h3 {
+        font-size: 22px;
+    }
+
+    .finalizar-pedido button {
+        width: 100%;
+    }
+}
+
+

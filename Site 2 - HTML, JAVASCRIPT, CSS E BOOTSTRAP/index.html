@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oficina Geek</title>
+    <link rel="shortcut icon" href="logo-icone-novo.png" type="image/x-icon">    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="cabecalho">
+        <img src="logo-icone-novo.png" alt="Logo Oficina Geek">
+        <h1>OFICINA <span>GEEK</span></h1>
+        <nav>
+            <a href="#" data-filtro="todos">Início</a>
+            <a href="#" data-filtro="action-figures"><span class="icone-menu"><i data-lucide="person-standing"></i></span> Action Figures</a>
+            <a href="#" data-filtro="iluminacao"><span class="icone-menu"><i data-lucide="lamp-desk"></i></span> Iluminação</a>
+            <a href="#" data-filtro="decoracao"><span class="icone-menu"><i data-lucide="box"></i></span> Decoração</a>
+            <a href="#" data-filtro="acessorios"><span class="icone-menu"><i data-lucide="headphones"></i></span> Acessórios</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="destaque">
+
+            <center><h2>SEU UNIVERSO <span>GEEK</span> COMEÇA AQUI!</h2></center>
+
+            
+
+        </section>
+    </main>
+
+    <section class="produtos">
+        <h2>PRODUTOS EM DESTAQUE</h2>
+
+        <div class="lista-produtos">
+
+        <div class="produto-card" data-categoria="action-figures">            
+            <img src="Venom.jpg" alt="Action Figure Venom">
+            <h3>VENOM</h3>
+            <p>Personagem Colecionável</p>
+            <p class="preco">R$ 149,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="acessorios">
+            <img src="Suporte Ghost Face.jpg" alt="Suporte Geek" class="imagem-ghostface">
+            <h3>SUPORTE GHOSTFACE</h3>
+            <p>Suporte Controle Gamer</p>
+            <p class="preco">R$ 89,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="action-figures">
+            <img src="action-figure-joker.jpg" alt="Action Figure Joker">
+            <h3>CORINGA</h3>
+            <P>Personagem Colecionável</P>
+            <p class="preco">R$ 179,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="action-figures">
+            <img src="Action-Kratos-novo.jpg" alt="Action Figure Kratos">
+            <h3>GOD OF WAR</h3>
+            <p>Personagem Colecionável</p>
+            <p class="preco">R$199,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="action-figures">
+            <img src="action-figure-flash.jpg" alt="Action Figure Flash">
+            <h3>THE FLASH</h3>
+            <p>Personagem Colecionável</p>
+            <p class="preco">R$149,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="action-figures">
+            <img src="action-figure-batman-e-robin.jpg" alt="Action Figure Batman e Robin">
+            <h3>BATMAN E ROBIN</h3>
+            <p>Personagem Colecionável</p>
+            <p class="preco">R$249,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="action-figures">
+            <img src="action-figure-thanos.jpg" alt="Action Figure Thanos">
+            <h3>THANOS</h3>
+            <p>Personagem Colecionável</p>
+            <p class="preco">R$149,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="iluminacao">
+            <img src="iluminaria3d-gta6.jpg" alt="Luminaria Gta6">
+            <h3>LUMINARIA GTA VI</h3>
+            <p>Luminaria Gamer</p>
+            <p class="preco">R$119,90</p>
+            <button>Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="iluminacao">
+            <img src="luminaria-playstation.jpg" alt="Luminaria PlayStation">
+            <h3>LUMINARIA PLAYSTATION</h3>
+            <p>Luminaria Gamer</p>
+            <p class="preco">R$139,90</p>
+            <button>Comprar</button>
+        </div>
+
+        </div>
+    </section>
+    
+    <section class="ofertas">
+        <h2>OFERTAS E NOVIDADES</h2>
+        <div class="banner-oferta">
+            <h3>ENCONTRE SEU PRÓXIMO ITEM FAVORITO</h3>
+            <p>Novidades e produtos especiais para completar seu universo geek.</p>
+            <button>VER PRODUTOS</button>
+        </div>
+    </section>
+    
+    <section class="categorias">
+        <h2>CATEGORIAS</h2>
+        <div class="lista-categorias">
+            <div class="categoria-card" data-filtro="action-figures">
+                <h3>ACTION FIGURES</h3>
+            </div>
+
+            <div class="categoria-card" data-filtro="iluminacao">
+                <h3>ILUMINAÇÃO</h3>
+            </div>
+
+            <div class="categoria-card" data-filtro="decoracao">
+                <h3>DECORAÇÃO</h3>
+            </div>
+
+            <div class="categoria-card" data-filtro="acessorios">
+                <h3>ACESSÓRIOS</h3>
+            </div>
+        </div>
+    </section>
+        
+    
+
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

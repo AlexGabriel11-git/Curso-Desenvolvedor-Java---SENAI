@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pagamento | Oficina Geek</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="cabecalho">
+    <img src="logo-icone-novo.png" alt="Logo Oficina Geek">
+
+    <h1>OFICINA <span>GEEK</span></h1>
+</header>
+
+
+<main class="pagina-pagamento">
+
+    <h2>FINALIZAR <span>COMPRA</span></h2>
+
+    <div class="conteudo-pagamento">
+
+<div class="resumo-compra">
+
+    <h3>RESUMO DO PEDIDO</h3>
+
+    <div class="produto-escolhido">
+
+        <img id="imagem-produto" src="logo-icone-novo.png" alt="Produto escolhido">
+
+        <div>
+            <h4 id="nome-produto">Produto selecionado</h4>
+            <p>Quantidade: 1</p>
+            <p id="preco-produto" class="preco">R$ 0,00</p>
+        </div>
+
+
+<div class="dados-comprador">
+
+    <h3>DADOS DO COMPRADOR</h3>
+
+    <label for="nome">Nome completo</label>
+    <input type="text" id="nome" placeholder="Digite seu nome">
+
+    <label for="email">E-mail</label>
+    <input type="email" id="email" placeholder="Digite seu e-mail">
+
+    <label for="telefone">Telefone</label>
+    <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+
+</div>
+
+
+<div class="formas-pagamento">
+
+    <h3>FORMA DE PAGAMENTO</h3>
+
+    <label>
+        <input type="radio" name="pagamento" value="pix" checked>
+        PIX
+    </label>
+
+    <label>
+        <input type="radio" name="pagamento" value="cartao">
+        Cartão de crédito
+    </label>
+
+</div>
+
+
+<div class="finalizar-pedido">
+
+    <h3>TOTAL DA COMPRA</h3>
+
+    <p id="total-compra">R$ 0,00</p>
+
+    <button id="btn-finalizar">
+        FINALIZAR PEDIDO
+    </button>
+
+    <a href="index.html">Voltar para a loja</a>
+
+</div>
+
+
+
+
+    </div>
+
+</div>
+
+
+    </div>
+
+</main>
+
+<script src="script.js"></script>
+
+
+
+</body>
+</html>
